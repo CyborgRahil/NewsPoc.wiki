@@ -20,4 +20,6 @@ I created this POC for a few reasons:
 * Espresso
 * Robolectric
 
+![Clean Architecture](https://res.cloudinary.com/birthdayapp786/image/upload/v1537889110/clean_architecture_reloaded_main.png)
+
 
