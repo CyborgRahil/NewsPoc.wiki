@@ -20,6 +20,4 @@ I created this POC for a few reasons:
 * Espresso
 * Robolectric
 
-Architecture image are given below:
-![App Architecture Image](https://res.cloudinary.com/birthdayapp786/image/upload/v1537886837/architecture.png)
 
