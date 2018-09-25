@@ -1,4 +1,4 @@
-                                               **# NewsPOC**
+                                                             # **NewsPOC**
 I created this POC for a few reasons:
 
 * To experiment with modularisation
@@ -21,5 +21,5 @@ I created this POC for a few reasons:
 * Robolectric
 
 Architecture image are given below:
-![](https://drive.google.com/file/d/12-x5z7KJn0ghfdXwy3v0Yxp42rvsy_ED/view?usp=sharing)
+![App Architecture Image](https://res.cloudinary.com/birthdayapp786/image/upload/v1537886837/architecture.png)
 
